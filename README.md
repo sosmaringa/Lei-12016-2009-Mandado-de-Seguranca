@@ -1,5 +1,7 @@
 # Lei nº 12.016, de 2009 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 12.016, de 7 de agosto de 2009 (disciplina o mandado de segurança individual e coletivo e dá outras providências) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-12016-2009-Mandado-de-Seguranca/
